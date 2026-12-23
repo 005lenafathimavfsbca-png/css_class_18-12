@@ -1,0 +1,37 @@
+
+@media all and (min-width: 0) {
+    .page-wrap {
+        width: 100%;
+    }
+}
+
+@media screen and (min-width: 601px) {
+    .nav-bar {
+        display: flex;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .card-row {
+        display: flex;
+        flex-direction: column;
+    }
+}
+
+@media screen and (min-width: 601px) {
+    .card-row {
+        display: flex;
+        flex-direction: row;
+    }
+}
+
+@media print {
+    .sticky-banner {
+        position: static;
+    }
+}
+@media not screen and (min-width: 768px) {
+    .compact-note {
+        display: block;
+    }
+}

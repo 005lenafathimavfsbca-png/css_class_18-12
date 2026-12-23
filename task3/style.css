@@ -1,0 +1,17 @@
+@media screen and (min-width: 601px) and (max-width: 900px) {
+    .notice {
+        background: rgb(3, 70, 92);
+    }
+}
+@media screen and (max-width: 520px),
+screen and (orientation: portrait) {
+    .card-strip {
+        display: flex;
+        flex-direction: column;
+    }
+}
+@media not screen and (min-width: 768px) {
+    .hint {
+        display: block;
+    }
+}

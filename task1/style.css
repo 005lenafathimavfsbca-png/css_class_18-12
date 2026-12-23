@@ -1,0 +1,29 @@
+@media all {
+    .timetable {
+        max-width: 1000px;
+        margin: auto;
+    }
+}
+@media screen {
+    .top-bar {
+        position: sticky;
+        top: 0;
+        background: blue;
+        color: white;
+    }
+
+    .status {
+        background: lightgreen;
+    }
+}
+
+@media print {
+    nav, button {
+        display: none;
+    }
+
+    body {
+        background: white;
+        color: black;
+    }
+}
